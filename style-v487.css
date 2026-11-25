@@ -1,0 +1,11 @@
+/* v487: compact direct unit buttons on grade 6 subject pages. */
+.p487-unit-picker{padding:16px;margin:14px 0;border:2px solid #a5c9c1;border-radius:18px;background:#f6fbf9;color:#214b4b}
+.p487-unit-picker h2{font-size:21px;line-height:1.5;margin:0 0 8px}
+.p487-unit-picker p{font-size:15px;line-height:1.6;margin:0 0 12px}
+.p487-unit-list{display:grid;grid-template-columns:1fr;gap:8px}
+.p487-unit-button{display:flex;align-items:center;text-align:left;gap:12px;width:100%;border:1px solid #b8d1cc;border-radius:13px;background:white;color:#22434b;min-height:56px;padding:10px 12px;font:600 16px/1.5 system-ui,'Noto Sans JP',sans-serif;cursor:pointer;overflow-wrap:anywhere}
+.p487-index{display:grid;place-items:center;flex:none;width:30px;height:30px;background:#e9f3ef;color:#285d54;border-radius:50%;font-weight:700}
+.p487-unit-button:focus-visible{outline:3px solid #237987;outline-offset:2px}
+.v480-inner:has(.p487-unit-picker)>.p484-course-restore{display:none!important}
+@media(min-width:760px){.p487-unit-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.p487-unit-picker{padding:12px}.p487-unit-button{font-size:15px;padding:9px 10px}}
